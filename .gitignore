@@ -26,3 +26,13 @@ dist/
 build/
 *.deb
 google-chrome-stable_current_amd64.deb
+
+# Documentos acadêmicos e PDFs locais (mantidos fora do repositório de deploy)
+Documentos/
+artigos/
+Artigo Curto/
+Mapeamento/
+questionário/
+*.pdf
+*.docx
+*.xlsx
